@@ -1,0 +1,3 @@
+Method,Centralised_Upper_Bound_%,Final_Global_Acc_%,Client_Fairness_Std_%,Worst_10pct_Client_Acc_%,Rounds_to_Target,Total_Comm_KB
+FedAvg,99.96,99.79,0.94,98.66,3,132.89
+HetAware,99.96,99.35,2.55,97.71,1,164.06
